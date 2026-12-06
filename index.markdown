@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Galapagos Triple Junction OBS Experiment
+title: TORRRTUGA
 ---
 
 <style>
@@ -165,7 +165,7 @@ title: Galapagos Triple Junction OBS Experiment
 
 <br>
 
-<b>This is the website/blog for the Galapagos Triple Junction ocean-bottom seismometer (OBS) Deployment, a massive deployment of 45 OBSs in the Pacific Ocean. </b> The goal of this ambitious seismic experiment is to provide the most robust and detailed images of the upper mantle beneath a ridge-ridge triple junction, thereby illuminating the origin of mantle upwellings and the internal structures in oceanic plates. This page contains links to blog posts and more information about the experiment. [Contact us](https://galapagostriplejunctionobs.github.io/About/Contact) if you have any questions!
+<b>This is the website/blog for the TORRRTUGA Experiment (Triple-junction OBS Ridge-Ridge_Ridge Tomography of Upwelling Galapagos Asthenosphere). This experiment involves the deployment of a large (45 instrument) array of broadband ocean bottom seismic instruments across two (of the three) mid-ocean ridges that meet at the Galapagos Triple in eastern equatorial the Pacific Ocean. </b> The goal of this ambitious seismic experiment is to provide the most robust and detailed images of the upper mantle beneath two quite different mid-ocean ridges, to illuminate the processes of mantle upwelling, oceanic plate formation, melting, and the internal structures of oceanic plates. This page contains links to blog posts and more information about the experiment. [Contact us](https://galapagostriplejunctionobs.github.io/About/Contact) if you have any questions!
 
 <div style="margin-top: 2em;">
   <p><strong>Share this page:</strong></p>
