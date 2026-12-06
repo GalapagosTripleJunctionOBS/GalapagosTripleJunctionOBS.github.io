@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Galapagos Triple Junction OBS Deployment
+title: Galapagos Triple Junction OBS Experiment
 ---
 
 <style>
