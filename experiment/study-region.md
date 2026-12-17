@@ -15,7 +15,7 @@ The study region for this experiment encompasses a region across the Galapagos t
 
 ![Map](../assets/images/study-region-map.png)
 
-The map above shows the route of the GTJ OBS deployment. The background color shows bathymetry, with yellower colors corresponding to shallower bathymetry; the yellowest regions highlight the Pacific-Cocos Ridge and the Cocos-Nazca ridge. The plotted symbols indicate to OBS locations. 
+The map above shows the route of the TORRRTUGA OBS deployment. The background color shows bathymetry, with yellower colors corresponding to shallower bathymetry; the yellowest regions highlight the Pacific-Cocos Ridge and the Cocos-Nazca ridge. The plotted symbols indicate to OBS locations. 
 
 
 <div style="margin-top: 2em;">
