@@ -76,5 +76,31 @@ permalink: /experiment/team/
 </div>
 
 ## Recovery Cruise
+<div class="team-section">
+  <table class="team-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Institution</th>
+        <th>Role</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Zachary Eilon</td><td>University of California Santa Barbara</td><td>Chief Scientist</td></tr>
+      <tr><td>HyeJeong Kim</td><td>University of Hawai‘i at Mānoa
+ </td><td>Co-Chief Scientist</td></tr>
+      <tr><td>Shubh Agrawal</td><td>University of Tasmania</td><td>Co-Chief Scientist</td></tr>
+      <tr><td>Kenni Godana</td><td>University of California Santa Barbara</td><td>Graduate Student</td></tr>
+      <tr><td>Nicolas Valencia</td><td>University of California Santa Barbara</td><td>Graduate Student</td></tr>
+      <tr><td>Jessica Saunders</td><td>University of California Santa Barbara</td><td>Graduate Student</td></tr>
+      <tr><td>Josephine Shostak</td><td>University of California Santa Barbara</td><td>Graduate Student</td></tr>
+      <tr><td>Sophie Kujawski</td><td>University of Hawai‘i at Mānoa</td><td>Graduate Student</td></tr>
+      <tr><td>Ana Jimenez Bustos</td><td>University of Utah</td><td>Graduate Student</td></tr>
+      <tr><td>Carla Farris</td><td>University of Illinois Urbana-Champaign</td><td>Undergraduate Student</td></tr>
+      <tr><td>Beth Shallon</td><td>University of California, Riverside</td><td>Graduate Student</td></tr>
+      <tr><td>Yeshey Seldon</td><td>Southern Methodist University</td><td>Researcher</td></tr>
 
+    </tbody>
+  </table>
+</div>
 [← Back to Home](/)
