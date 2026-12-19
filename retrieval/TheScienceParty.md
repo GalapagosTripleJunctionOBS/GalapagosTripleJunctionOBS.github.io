@@ -1,0 +1,85 @@
+---
+layout: default
+title: Blog Posts
+permalink: /retrieval/TheScienceParty/
+---
+
+
+<style>
+  header {
+    background-color: #0077be !important;
+    background-image: linear-gradient(120deg, #003973, #0077be, #00c6ff) !important;
+  }
+</style>
+
+# Meet the Science Team!
+
+### Who’s on the science team (at a glance)?
+
+#### 1. Zach Eilon — Chief Scientist (UCSB)
+#### 2. HyeJeong Kim - Co-Chief Scientist (University of Hawai‘i at Mānoa)
+#### 3. Shubh Agrawal — Co-Chief Scientist (University of Tasmania)
+#### 4. Kenni Godana — Graduate Student (UCSB)
+#### 5. Jess Saunders — Graduate Student (UCSB)
+#### 6. Nico Valencia — Graduate Student (UCSB)
+#### 7. Josie Shostak - Graduate Student (UCSB)
+#### 8. Sophie Kujawski — Graduate Student (University of Hawai‘i at Mānoa)
+#### 9. AJ Bustos — Graduate Student (University of Utah)
+#### 10. Carla Farris — Graduate Student (UIUC)
+#### 11. Beth Shallon — Graduate Student (UC Riverside)
+#### 12. Yeshey Seldon — Graduate Student (Southern Methodist University)
+#### 13. John Lee — Undergraduate Student (Boston College)
+
+```
+### *The Science Party is led on land by Zach Eilon, with Josh Russell serving as Chief Scientist and Anant Hariharan and Will Frazer as Co-Chief Scientists. Our group also includes graduate and undergraduate students, along with researchers from several universities. Each person brings their own background and perspective to the project, so I sat down with each of them for a short interview to introduce the team.*
+```
+
+**Zachary (Zach) Eilon** is ...
+
+**HyeJeong Kim** is an assistant professor in Marine Geophysics at the University of Hawaii at Manoa. She has been on multiple cruises, but this is her first time on a US vessel and with shifts! She uses seismic records to image Earth’s interior, including OBS data from many different experiments. Thus, she values fieldwork, as without it, no new data will be available. As a co-chief scientist in charge of the night shifts, she will work with the chief, technicians, and junior participants to make sure the cruise is safe, successful, and memorable.
+
+**Shubh Agrawal** is currently between jobs, having finished a postdoctoral fellowship at University of South Carolina and heading to another (!) at University of Tasmania to undertake Antartica research. Trained as a civil engineer, Shubh, now derives pleasure out of staring at seismic waveforms, in an effort to understand the structure of solid Earth and the forces driving it. The TORRRTUGA recovery cruise is his first time not being on a continent for more than a day, resultantly, he is intrigued about the possible altered state of being, both physiologically and psychologically. As a co-chief scientist, Shubh will aim to keep the spirits high and make sure the science team has a *swell* time!
+
+**Keneni (Kenni) Godana** is a fifth-year PhD candidate at UCSB and a mid-ocean ridge expert. Her research focuses on improving seismic attenuation measurements, or how seismic waves lose energy, in settings ranging from mid-ocean ridges to Yellowstone National Park. By using synthetic data, she studies how to parse out noise associated with elastic processes from the anelastic signal targeted using attenuation measurements. Kenni was also a participant on the deployment cruise and is especially excited to see the project through. Since the project was previously meant to be included in her dissertation, she feels grateful to be included in its data collection and to be at sea again for another chance to see a whale. When they are not looking at wiggles, Kenni enjoys watching and playing basketball, reading, and trying new foods.
+
+**Jessica (Jess) Saunders** is a second-year graduate student at UCSB. She spent her first year at UCSB working with previously collected OBS data, where she utilized recorded Rayleigh waves to investigate Earth's structure and prepare for the retrieval of the TORRRTUGA data set. Having been a part of the deployment cruise, she feels lucky to have seen the data collection from start to finish. She is very excited to jump into data analysis headfirst and would like to emphasize how rewarding it feels to learn alongside so many brilliant scientists. She acknowledges that beginning a new project with such valuable data can be daunting, but emphasizes that building a broad community of like-minded thinkers makes this new chapter feel much less intimidating. Jess feels that being directly involved in the collection of the data that will be used in her research is a fantastic opportunity that further connects her to her work and fuels her passion for discovery.
+
+**Nicholas (Nico) Valencia**...
+
+**Josephine (Josie) Shostak**...
+
+**Sophie Kujawski** is a first-year PhD student at the University of Hawaiʻi at Mānoa. Originally from Philadelphia, she graduated from Drexel University in 2025 with degrees in Geoscience and Mathematics. Now, she is studying lithospheric flexure within the Hawaiian-Emperor Seamount Chain and developing machine learning techniques to improve active-source marine seismic data processing. The TORRRTUGA recovery mission will be her first cruise, and she's excited to learn how the heavy machinery works on the R/V Sally Ride. While aboard, she will be reading a lot, seeing how high she can jump when the ship heaves, and cataloguing her music library.
+
+**AJ Bustos**..
+
+**Carla Maria Farris** is a 2nd year PhD student at the University of Illinois Urbana-Champaign who turned to geology following her undergraduate degree in physics. At the intersection of these two fields she found geophysics, where she now focuses primarily on volcano modelling. In her current research, Carla employs new methods of supercomputing, machine learning, and artificial intelligence to create complex volcano deformation and forecasting models to be applied to systems around the globe. Her main excitement in embarking on the cruise is the opportunity to contribute to the acquisition of data in a location as geologically unique as the Galapagos Triple-Junction and to see the work that will be produced from it. Building upon her fascination in the sciences, Carla is also a dinosaur enthusiast and enjoys all talks of the prehistoric creatures. Overall, Carla is an individual who loves to learn and is endlessly grateful to be able to do so surrounded by a crew of brilliant scientists along the TORRRTUGA expedition.
+
+**Beth Shallon**..
+
+**Yeshey Seldon** is a third-year PhD student in Geophysics at Southern Methodist University, where she studies the late-stage evolution of the Irving-Dallas earthquake sequence using machine learning. Although her research do not focus on mid-ocean ridges, she is excited to help recover the OBS and to learn about life at sea. She hopes to contribute to TORRRTUGA by exploring machine learning methods to detect the smallest possible earthquakes. This is Yeshey's first research cruise, and coming from the Himalayas of Bhutan, heading out to sea is a big step. She is excited for everything ahead.
+
+**John Lee** is a senior undergraduate at Boston College majoring in Geological Sciences. He comes from a diverse background, with experiences including drone photogrammetry, cleaning bathymetry data from the equatorial Atlantic, and a summer geology field camp in central Wyoming. Now, for his senior thesis, he is working on a multichannel seismic dataset collected from the subducting Pacific Plate in the central Marianas to decipher the extent of serpentinization along bending-related normal faults in the outer rise. He has applied to graduate schools to focus on marine geophysics. This is John’s first research cruise ever, and he is looking forward to this upcoming journey to the Pacific Ocean to gain more exposure to passive-source seismology. He is excited to get to know many people with similar interests and to have the unique experience of spending Christmas and the New Year at sea. As on the deployment cruise, John is the only undergraduate in the science party. He joined this cruise to learn geophysics through hands-on experience, to become a helpful watchstander during operations, and to make new connections.
+
+```
+<figure>
+  <img src="/assets/images/TeamPic_Post1.png" alt="Photo of the Science Part on Deck" style="max-width: 95%; height: auto; display: block; margin: 1.5em auto;" />
+  <figcaption style="text-align: center;">Science party aboard the R/V Marcus Langseth. Front row (from left to right): .... Back row (from left to right): ....</figcaption>
+</figure>
+```
+
+
+<div style="margin-top: 2em;">
+  <p><strong>Share this page:</strong></p>
+  <a href="https://twitter.com/intent/tweet?url={{ page.url | absolute_url }}&text={{ page.title | uri_escape }}" target="_blank" style="margin-right: 10px;">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/twitter.svg" alt="Twitter" width="24" height="24">
+  </a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url }}" target="_blank" style="margin-right: 10px;">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/facebook.svg" alt="Facebook" width="24" height="24">
+  </a>
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url={{ page.url | absolute_url }}&title={{ page.title | uri_escape }}" target="_blank">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/linkedin.svg" alt="LinkedIn" width="24" height="24">
+  </a>
+</div>
+
+
+[← Back to Home](/)

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Blog Post 1
+title: Adiós, Costa Rica!
 permalink: /news/RecoveryBeginning/
 ---
 
@@ -12,54 +12,22 @@ permalink: /news/RecoveryBeginning/
   }
 </style>
 
-# LOREM IPSUM STUFF
 
-```
-Emphasis, aka italics, with *asterisks* or _underscores_.
+# The Galapagos Triple Junction OBS Recovery is underway!
 
-Strong emphasis, aka bold, with **asterisks** or __underscores__.
+ **Friday December 18th; 16:08 (UTC-6)**.
 
-Combined emphasis with **asterisks and _underscores_**.
+R/V Sally Ride departed the verdant, sweltering shores of Golfilto, Costa Rica, at low tide on 18th of December, 2026. The [science party](https://galapagostriplejunctionobs.github.io/experiment/team/) bid adieu to the cornucopia of tropical birds and a bottlenose dolphin accompanied us partway through the Golfo Dulce. Around 19:45, we crossed over to the Coco's plate, with magnetometer and multi-beaming in place. You can follow our path on [Marine Traffic's website.](https://www.marinetraffic.com/en/ais/details/ships/shipid:993463) and our journey, on the Retrieval blog.
 
-Strikethrough uses two tildes. ~~Scratch this.~~
+<figure>
+  <img src="/assets/rec_imgs/golfito.jpeg" alt="Science crew, beaming before boarding the Sally Ride!" style="max-width: 95%; height: auto; display: block; margin: 1.5em auto;" />
+  <figcaption style="text-align: center;">Science crew, beaming before boarding the Sally Ride!</figcaption>
+</figure>
 
-**This is bold text**
-
-__This is bold text__
-
-*This is italic text*
-
-_This is italic text_
-
-~~Strikethrough~~
-```
-
-Emphasis, aka italics, with *asterisks* or _underscores_.
-
-Strong emphasis, aka bold, with **asterisks** or __underscores__.
-
-Combined emphasis with **asterisks and _underscores_**.
-
-Strikethrough uses two tildes. ~~Scratch this.~~
-
-**This is bold text**
-
-__This is bold text__
-
-*This is italic text*
-
-_This is italic text_
-
-~~Strikethrough~~
 
 <div style="margin-top: 2em;">
   <p><strong>Share this page:</strong></p>
-  <a href="https://twitter.com/intent/tweet?url={{ page.url | absolute_url }}&text={{ page.title | uri_escape }}" target="_blank" style="margin-right: 10px;">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/twitter.svg" alt="Twitter" width="24" height="24">
-  </a>
-  <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url }}" target="_blank" style="margin-right: 10px;">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/facebook.svg" alt="Facebook" width="24" height="24">
-  </a>
+
   <a href="https://www.linkedin.com/shareArticle?mini=true&url={{ page.url | absolute_url }}&title={{ page.title | uri_escape }}" target="_blank">
     <img src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/linkedin.svg" alt="LinkedIn" width="24" height="24">
   </a>
