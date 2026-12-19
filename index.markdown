@@ -122,8 +122,9 @@ title: TORRRTUGA
   <div class="dropdown news">
     <div class="dropdown-button">News ▼</div>
     <div class="dropdown-content">
+      <a href="/news/RecoveryBeginning">Adiós, Costa Rica!</a>
       <a href="/news/DeparturefromSanDiego">Sucessful Departure from San Diego!</a>
-     <a href="/news/VoyageDetails">Track our Progress!</a>
+
     </div>
   </div>
 
@@ -140,9 +141,9 @@ title: TORRRTUGA
       <a href="/deployment/TheseAreAFewofOurFavoriteThings"> These Are a Few of *Our* Favorite Things </a>
       <a href="/deployment/WhatitTakestoDeployanOBS"> What it Takes to Deploy an OBS </a>
 
-    
 
-     
+
+
     </div>
   </div>
 
@@ -150,6 +151,7 @@ title: TORRRTUGA
     <div class="dropdown-button">Retrieval Blog ▼</div>
     <div class="dropdown-content">
       <!--
+      <a href="/news/VoyageDetails">Track our Progress!</a>
       <a href="/retrieval/day1">Day 1</a>
       <a href="/retrieval/day2">Day 2</a>
       <a href="/retrieval/day3">Day 3</a>
