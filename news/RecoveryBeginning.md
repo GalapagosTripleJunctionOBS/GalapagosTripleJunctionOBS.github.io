@@ -15,9 +15,9 @@ permalink: /news/RecoveryBeginning/
 
 # The Galapagos Triple Junction OBS Recovery is underway!
 
- **Friday December 18th; 16:08 (UTC-6)**.
+ **Friday December 18th**.
 
-R/V Sally Ride departed the verdant, sweltering shores of Golfilto, Costa Rica, at low tide on 18th of December, 2026. The [science party](https://galapagostriplejunctionobs.github.io/experiment/team/) bid adieu to the cornucopia of tropical birds and a bottlenose dolphin accompanied us partway through the Golfo Dulce. Around 19:45, we crossed over to the Coco's plate, with magnetometer and multi-beaming in place. You can follow our path on [Marine Traffic's website.](https://www.marinetraffic.com/en/ais/details/ships/shipid:993463) and our journey, on the Retrieval blog.
+R/V Sally Ride departed the verdant, sweltering shores of Golfilto, Costa Rica, at low tide (16:08; UTC-6) on 18th of December, 2026. The [science party](https://galapagostriplejunctionobs.github.io/experiment/team/) bid adieu to the cornucopia of tropical birds and a bottlenose dolphin accompanied us partway through the Golfo Dulce. Around 19:45, we crossed over to the Coco's plate, with magnetometer and multi-beaming in place. You can follow our path on [Marine Traffic's website](https://www.marinetraffic.com/en/ais/details/ships/shipid:993463), and our musings, on the Retrieval blog.
 
 <figure>
   <img src="/assets/rec_imgs/golfito.jpeg" alt="Science crew, beaming before boarding the Sally Ride!" style="max-width: 95%; height: auto; display: block; margin: 1.5em auto;" />
