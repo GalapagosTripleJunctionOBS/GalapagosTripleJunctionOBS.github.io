@@ -28,12 +28,10 @@ permalink: /retrieval/TheScienceParty/
 #### 12. Yeshey Seldon — Graduate Student (Southern Methodist University)
 #### 13. John Lee — Undergraduate Student (Boston College)
 
-```
-### *The Science Party is led on land by Zach Eilon, with Josh Russell serving as Chief Scientist and Anant Hariharan and Will Frazer as Co-Chief Scientists. Our group also includes graduate and undergraduate students, along with researchers from several universities. Each person brings their own background and perspective to the project, so I sat down with each of them for a short interview to introduce the team
-```
+
 <figure>
   <img src="/assets/rec_imgs/golfito.jpeg" alt="Science crew, beaming before boarding the Sally Ride!" style="max-width: 95%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;">Science crew at Golfito, Costa Rica. Left to right: Yeshey, AH, Sophie, Keni, Nico, John, Jess, Zach, HyeJeong, Shubh, Beth, and Carla. Pic credits: Josie. !</figcaption>
+  <figcaption style="text-align: center;">Science crew at Golfito, Costa Rica, with R/V Sally Ride in the background. Left to right: Yeshey, AH, Sophie, Keni, Nico, John, Jess, Zach, HyeJeong, Shubh, Beth, and Carla. Pic credits: Josie.</figcaption>
 </figure>
 
 **Zachary (Zach) Eilon** is is the Chief Scientist on the ship, and the PI of the TORRRTUGA experiment. Originally from England, has lived in Southern California between the mountains and the Pacific ocean for nearly 10 years. Zach is a professor of geophysics at UC Santa Barbara, in the Earth Science department. There, he teaches a range of classes from the intro “rocks for jocks” to highly specialised upper division and graduate classes on topics like tectonophysics and inverse theory (he’ll start teaching the 2027 instalment three weeks into this trip, and two of the students are aboard!). His research group, which includes Kenni, Jess, and Nico sailing on this trip, researches various topics around the theme of mantle seismology and Earth imaging. He is incredibly excited about finally recovering the data from this experiment, which he dreamt up more than 6 years ago. He was supposed to also lead the deployment cruise, but it actually set sail on the day his second daughter was born, just over 15 months ago. He hopes these instruments have been sleeping more peacefully than she has.
@@ -65,12 +63,6 @@ Nico will be working with the TORRRTUGA dataset over the next several years, foc
 
 **John Lee** is a senior undergraduate at Boston College majoring in Geological Sciences. He comes from a diverse background, with experiences including drone photogrammetry, cleaning bathymetry data from the equatorial Atlantic, and a summer geology field camp in central Wyoming. Now, for his senior thesis, he is working on a multichannel seismic dataset collected from the subducting Pacific Plate in the central Marianas to decipher the extent of serpentinization along bending-related normal faults in the outer rise. He has applied to graduate schools to focus on marine geophysics. This is John’s first research cruise ever, and he is looking forward to this upcoming journey to the Pacific Ocean to gain more exposure to passive-source seismology. He is excited to get to know many people with similar interests and to have the unique experience of spending Christmas and the New Year at sea. As on the deployment cruise, John is the only undergraduate in the science party. He joined this cruise to learn geophysics through hands-on experience, to become a helpful watchstander during operations, and to make new connections.
 
-```
-<figure>
-  <img src="/assets/images/TeamPic_Post1.png" alt="Photo of the Science Part on Deck" style="max-width: 95%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;">Science party aboard the R/V Sally Ride. Front row (from left to right): .... Back row (from left to right): ....</figcaption>
-</figure>
-```
 
 
 <div style="margin-top: 2em;">
