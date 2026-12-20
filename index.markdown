@@ -150,8 +150,9 @@ title: TORRRTUGA
   <div class="dropdown retrieval">
     <div class="dropdown-button">Retrieval Blog ▼</div>
     <div class="dropdown-content">
+    <a href="/retrieval/TheScienceParty/"> The Recovery Science Team!</a>
       <!--
-        <a href="/retrieval/TheScienceParty/"> The Recovery Science Team!</a>
+
       <a href="/news/VoyageDetails">Track our Progress!</a>
       <a href="/retrieval/day1">Day 1</a>
       <a href="/retrieval/day2">Day 2</a>
