@@ -21,7 +21,7 @@ R/V Sally Ride departed the verdant, sweltering shores of Golfilto, Costa Rica, 
 
 <figure>
   <img src="/assets/rec_imgs/sunset_20Dec.jpg" alt="Science crew enjoying their first sunset together with Coco's Booby, amidst El niño weather!" style="max-width: 95%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;">Science crew enjoying their first sunset together with [Cocos Booby](https://en.wikipedia.org/wiki/Cocos_booby), amidst El niño weather!</figcaption>
+  <figcaption style="text-align: center;">Science crew enjoying their first sunset together with Cocos Booby (can be seen swarming the mast), amidst El niño weather!</figcaption>
 </figure>
 
 
