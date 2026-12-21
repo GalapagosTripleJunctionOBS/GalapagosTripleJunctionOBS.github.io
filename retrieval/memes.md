@@ -17,7 +17,7 @@ Science at sea is a serious matter. It demands critical thinking, precision, and
 
 Sometimes, though, we can lose sight of the humanity of our science — the very personality that drives the mission. In my current read, I Who Have Never Known Men by Jaqueline Harpman, she frames this exquisitely when she writes “But human beings need to speak, otherwise they lose their humanity.” With days on the ship scheduled down to the second and shifts that turn like clockwork, it is dangerously easy to fall into the rhythm of monotony. A reprieve was needed.
 
-If you, too, are a scientist (or someone who has taken a middle school biology class), you have likely heard the term “gene”. It is the backbone of our DNA and, thus, the backbone of our humanity. Our biological humanity, that is. In 1976, evolutionary biologist Richard Dawkins aimed to create a term that encompasses the backbone of our humanity looking through a cultural lens. Under this term, we would include things such as catchphrases and fashions of a time, or anything that may be imitated across generations and understood across the centuries.
+If you, too, are a scientist (or someone who has taken a middle school biology class), you have likely heard the term “gene”. It is the backbone of our DNA and, thus, the backbone of our humanity. Our biological humanity, that is. In 1976, evolutionary biologist [Richard Dawkins](https://en.wikipedia.org/wiki/Richard_Dawkins) aimed to create a term that encompasses the backbone of our humanity looking through a cultural lens. Under this term, we would include things such as catchphrases and fashions of a time, or anything that may be imitated across generations and understood across the centuries.
 Drawing from the Ancient Greek term mīmēma for “something imitated”, Dawkins coined the term mimeme, which we have come to know very fondly as [meme](https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1).
 
 So, when looking for a vessel capable of reminding us of the true root of our time spent at sea, I looked no further than the meme.
@@ -31,6 +31,7 @@ Lovingly, Carla xoxo
   <figcaption style="text-align: center;"></figcaption>
 </figure>
 The hotel in Costa Rica had a jacuzzi despite the temperatures consistently being in the mid 30C (80s F), feel like much more. This did not stop our crew from enjoying it.
+
 **First night!**
 <figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
   <img src="/assets/rec_imgs/memes/lamb.png" style="width: 40%; height: auto;" />
@@ -49,7 +50,7 @@ The hotel in Costa Rica had a jacuzzi despite the temperatures consistently bein
 **Getting in the groove of life at sea**
 <figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
   <img src="/assets/rec_imgs/memes/night.jpg" style="width: 55%; height: auto;" />
-  <img src="/assets/rec_imgs/memes/gym.jpg" style="width: 30%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/gym.jpg" style="width: 35%; height: auto;" />
   <figcaption></figcaption>
 </figure>
 The gym aboard the ship does not have AC and instead rests at a comfortable temperature of 29C (84F) with 75% humidity.
