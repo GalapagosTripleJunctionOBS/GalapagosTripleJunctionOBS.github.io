@@ -24,43 +24,33 @@ So, when looking for a vessel capable of reminding us of the true root of our ti
 
 Lovingly, Carla xoxo
 
-<figure>
-  <img src="/assets/rec_imgs/memes/jaccuzi.jpg" style="max-width: 40%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;"></figcaption>
-</figure>
-<figure>
-  <img src="/assets/rec_imgs/memes/walk_boat.jpg" style="max-width: 40%; height: auto; display: block; margin: 1.5em auto;" />
+**Costa Rica to R/V Sally Ride!**
+<figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
+  <img src="/assets/rec_imgs/memes/jaccuzi.jpg" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/walk_boat.jpg" style="width: 40%; height: auto;" />
   <figcaption style="text-align: center;"></figcaption>
 </figure>
 The hotel in Costa Rica had a jacuzzi despite the temperatures consistently being in the mid 30C (80s F), feel like much more. This did not stop our crew from enjoying it.
-<figure>
-  <img src="/assets/rec_imgs/memes/lamb.png" style="max-width: 40%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;"></figcaption>
-</figure>
-<figure>
-  <img src="/assets/rec_imgs/memes/fall.gif" style="max-width: 50%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;"></figcaption>
+**First night!**
+<figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
+  <img src="/assets/rec_imgs/memes/lamb.png" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/fall.gif" style="width: 50%; height: auto;" />
+  <figcaption></figcaption>
 </figure>
 
-<figure>
-  <img src="/assets/rec_imgs/memes/AJ.jpg" style="max-width: 30%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;"></figcaption>
+**Drills & science!**
+<figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
+  <img src="/assets/rec_imgs/memes/AJ.jpg" style="width: 30%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/immersion.jpg" style="width: 30%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/zach.jpg" style="width: 30%; height: auto;" />
+  <figcaption></figcaption>
 </figure>
-<figure>
-  <img src="/assets/rec_imgs/memes/immersion.jpg" style="max-width: 30%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;"></figcaption>
-</figure>
-<figure>
-  <img src="/assets/rec_imgs/memes/zach.jpg" style="max-width: 30%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;"></figcaption>
-</figure>
-<figure>
-  <img src="/assets/rec_imgs/memes/night.jpg" style="max-width: 55%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;"></figcaption>
-</figure>
-<figure>
-  <img src="/assets/rec_imgs/memes/gym.jpg" style="max-width: 30%; height: auto; display: block; margin: 1.5em auto;" />
-  <figcaption style="text-align: center;"></figcaption>
+
+**Getting in the groove of life at sea**
+<figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
+  <img src="/assets/rec_imgs/memes/night.jpg" style="width: 55%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/gym.jpg" style="width: 30%; height: auto;" />
+  <figcaption></figcaption>
 </figure>
 The gym aboard the ship does not have AC and instead rests at a comfortable temperature of 29C (84F) with 75% humidity.
 
