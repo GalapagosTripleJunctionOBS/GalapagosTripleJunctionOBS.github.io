@@ -152,8 +152,9 @@ title: TORRRTUGA
     <div class="dropdown-content">
     <a href="/retrieval/TheScienceParty/"> The Recovery Science Team!</a>
     <a href="/retrieval/Mimeme/"> Cruise life through memes!</a>
-      <!--
 
+      <!--
+      <a href="/retrieval/birds/"> Cruise life through memes!</a>
       <a href="/news/VoyageDetails">Track our Progress!</a>
       <a href="/retrieval/day1">Day 1</a>
       <a href="/retrieval/day2">Day 2</a>
@@ -170,7 +171,7 @@ title: TORRRTUGA
 
 <br>
 
-<b>This is the website/blog for the TORRRTUGA Experiment (Triple-junction OBS Ridge-Ridge-Ridge Tomography of Upwelling Galapagos Asthenosphere). </b> This experiment involves the deployment of a large (45 instrument) array of broadband ocean bottom seismic instruments across two (of the three) mid-ocean ridges that meet at the Galapagos Triple in eastern equatorial the Pacific Ocean. The goal of this ambitious seismic experiment is to provide the most robust and detailed images of the upper mantle beneath two quite different mid-ocean ridges, to illuminate the processes of mantle upwelling, oceanic plate formation, melting, and the internal structures of oceanic plates. This page contains links to blog posts and more information about the experiment. [Contact us](https://galapagostriplejunctionobs.github.io/About/Contact) if you have any questions!
+ This experiment involves the deployment of a large (45 instrument) array of broadband ocean bottom seismic instruments across two (of the three) mid-ocean ridges that meet at the Galapagos Triple in eastern equatorial the Pacific Ocean. The goal of this ambitious seismic experiment is to provide the most robust and detailed images of the upper mantle beneath two quite different mid-ocean ridges, to illuminate the processes of mantle upwelling, oceanic plate formation, melting, and the internal structures of oceanic plates. This page contains links to blog posts and more information about the experiment. [Contact us](https://galapagostriplejunctionobs.github.io/About/Contact) if you have any questions!
 The instagram for the recovery cruise is [Seam of the World](https://www.instagram.com/seamoftheworld/).
 
 <div style="margin-top: 2em;">

@@ -24,6 +24,8 @@ So, when looking for a vessel capable of reminding us of the true root of our ti
 
 Lovingly, Carla xoxo
 
+*Note: we will keep adding new memes..*
+
 **Costa Rica to R/V Sally Ride!**
 <figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
   <img src="/assets/rec_imgs/memes/jaccuzi.jpg" style="width: 40%; height: auto;" />
