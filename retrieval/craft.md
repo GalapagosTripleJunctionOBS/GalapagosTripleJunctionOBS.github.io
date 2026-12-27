@@ -32,8 +32,8 @@ Josie started with a square snowflake, but after much trial and tribulation, she
 'Twas the night before Christmas when Jess put her calligraphy skills to work on the numbers for our white elephant gift exchange. Every number had its own character, and boy, were they cute! White elephant couldn't have gone better, with thoughtful gifts from everyone, from black cat socks to "your choice from the merch store." Highlights included a ship captain's hat embroidered with "TORRRTUGA," a disposable camera, and a Snoopy mug. Each was stolen three times before landing with its rightful new owner. I agree that this is not the most scientific work, but it is as important for morale and staying awake, which is equally important for science.
 
 <figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
-  <img src="/assets/rec_imgs/craft/4.JPG" style="width: 90%; height: auto;" />
-  <img src="/assets/rec_imgs/craft/5.JPG" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/craft/4.JPG" style="width: 30%; height: auto;" />
+  <img src="/assets/rec_imgs/craft/5.JPG" style="width: 60%; height: auto;" />
   <figcaption style="text-align: center;"></figcaption>
 </figure>
 
