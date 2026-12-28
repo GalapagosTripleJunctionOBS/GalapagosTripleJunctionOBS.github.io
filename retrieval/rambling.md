@@ -22,7 +22,7 @@ The open ocean is entrancing. Maybe it is easy to say this from the safety of a 
 
 The open ocean is also provocative. With no land in sight, it is easy to imagine how insignificantly small we are. Actually, it's not even a matter of imagination; the feeling is tangible. Our ship bobbing in the seemingly endless Pacific reminds me of the famous [Pale Blue Dot](https://en.wikipedia.org/wiki/Pale_Blue_Dot) picture captured by Voyager 1, a quarter of a century ago. Sagan was adamant that the picture should be taken, despite some resistance from NASA. He later wrote:
 
-    *"The Earth is a very small stage in a vast cosmic arena. Our posturings, our imagined self-importance, the delusion that we have some privileged position in the Universe, are challenged by this point of pale light. Our planet is a lonely speck in the great enveloping cosmic dark."*
+*"The Earth is a very small stage in a vast cosmic arena. Our posturings, our imagined self-importance, the delusion that we have some privileged position in the Universe, are challenged by this point of pale light. Our planet is a lonely speck in the great enveloping cosmic dark."*
 
 Although it might seem pessimistic at first glance, I find great comfort in the notion of humans not having a grand plan ordained for them. It is a clean sheet and we can fill it with whatever we deem meaningful. For instance, learning about the mechanisms driving melt under mid-ocean ridges, that too, a triple junction, no less (e.g., [Deborah et al. 2013](https://doi.org/10.1016/j.epsl.2013.04.018)). Or illuminating the erstwhile unmapped seafloor. As our research vessel R/V Sally Ride glides over the Pacific, it also continuously shoots out a fan of acoustic waves, which the seafloor reflects and is duly recorded back. This reveals the bathymetry in high detail (horizontal resolution of ~ 50m), with a variety of features. Seamounts *stand out* the most, which are basically volcanoes (active and dormant) at the seafloor. Three tectonic settings are conducive to their formation, where the melt breaches the oceanic crust: mid-ocean ridges, intraplate hotspots, and island arcs. More than 43,000 seamounts have been mapped ([Gevorgian et al. 2023](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022EA002331)); however, there are plenty left to discover and name. We have named two new ones: "Flattop Patricia" and "Xmas Walnut".
 
@@ -36,7 +36,7 @@ Shubh
 ps. the "the exceedingly calm" waters have been replaced by swells of upto 4 mt (~13 ft)!
 
 <figure>
-  <img src="/assets/rec_imgs/ramble/sunset_25dec.jpg" alt="Christmas sunset! PC: Zach Eilon." style="max-width: 95%; height: auto; display: block; margin: 1.5em auto;" />
+  <img src="/assets/rec_imgs/ramble/sunset_25dec.jpg" alt="Christmas sunset! PC: Zach Eilon." style="max-width: 100%; height: auto; display: block; margin: 1.5em auto;" />
   <figcaption style="text-align: center;">Christmas sunset! PC: Zach Eilon.</figcaption>
 </figure>
 
