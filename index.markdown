@@ -153,6 +153,7 @@ title: TORRRTUGA
     <a href="/retrieval/TheScienceParty/"> The Recovery Science Team!</a>
     <a href="/retrieval/Mimeme/"> Cruise life through memes!</a>
     <a href="/retrieval/craft/"> Crafting the night away</a>
+    <a href="/retrieval/ramble/"> Desultory Ramblings at Sea</a>
       <!--
       <a href="/retrieval/birds/"> Cruise life through memes!</a>
       <a href="/news/VoyageDetails">Track our Progress!</a>
