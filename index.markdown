@@ -24,7 +24,7 @@ title: TORRRTUGA
   header .project-tagline {
   color: #F6F4F7 !important;
   font-family: 'Source Sans 3', sans-serif;
-  font-size: 30px;
+  font-size: 20px;
   font-weight: 400;
   letter-spacing: 0.3px;
   }
@@ -224,7 +224,7 @@ title: TORRRTUGA
 </div>
 
 <br>
-The TORRRTUGA Experiment (Triple-junction OBS Ridge-Ridge-Ridge Tomography of Upwelling Galápagos Asthenosphere) is an ambitious ocean-bottom seismometer deployment to image and understand mid-ocean ridge dynamics. This experiment involves the deployment of a large (44 instrument) array of broadband ocean bottom seismic instruments across two (of the three) mid-ocean ridges that meet at the Galápagos Triple in eastern equatorial the Pacific Ocean.
+The TORRRTUGA experiment involves the deployment of a large (44 instrument) array of broadband ocean bottom seismic instruments across two (of the three) mid-ocean ridges that meet at the Galápagos Triple in eastern equatorial the Pacific Ocean.
 
  The goal of this seismic experiment is to provide the most robust and detailed images of the upper mantle beneath two quite different mid-ocean ridges, to illuminate the processes of mantle upwelling, oceanic plate formation, melting, and the internal structures of oceanic plates. This page contains links to blog posts and more information about the experiment. [Contact us](https://galapagostriplejunctionobs.github.io/About/Contact) if you have any questions!
 

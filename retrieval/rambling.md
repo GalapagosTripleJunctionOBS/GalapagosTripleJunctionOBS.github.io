@@ -5,10 +5,14 @@ permalink: /retrieval/ramble/
 ---
 
 <style>
-  header {
-    background-color: #0077be !important;
-    background-image: linear-gradient(120deg, #003973, #0077be, #00c6ff) !important;
-  }
+header {
+  background-color: #373644 !important;
+  background-image:
+    linear-gradient(
+      rgba(35, 34, 48, 0.30),
+      rgba(35, 34, 48, 0.45)
+    ),
+    url('/assets/rec_imgs/obs.jpg') !important;
 </style>
 
 Sitting on the aft deck, staring at the distant horizon, where the navy blue Pacific Ocean met the moody sky, I suddenly realised that this was the furthest I'd ever been from any civilisation. With a strong El Niño underway, we are cruising under a band of clouds, resulting in dramatic storm cells on display, all around us (see pic below). Some covering an entire quarter of the horizon, while others look like pencils of rain. Despite this, the water has been exceedingly calm with a gentle breeze with no 'white horses'. However, the sea surface temperatures have been anomolously high, even for El Niño years. An [Argo float](https://argo.ucsd.edu/about/) we deployed at 4.5° N, 95° W measured a ~2°C higher temperature (from a mean of 28°C) within a one-degree radius of the location.
