@@ -4,6 +4,16 @@ title: TORRRTUGA
 ---
 
 <style>
+
+  :root {
+  --background: #F6F4F7;
+  --lavender: #E5E0EF;
+  --periwinkle: #DCE2F1;
+  --sage: #DDE7DF;
+  --rose: #EADCE3;
+  --text: #373644;
+  --accent: #77718F;
+  }
   header {
     background-color: #0077be !important;
     background-image: linear-gradient(120deg, #003973, #0077be, #00c6ff) !important;
@@ -23,10 +33,17 @@ title: TORRRTUGA
 
 
 <style>
-/* Grid layout: 3 columns, 2 rows */
+/* Grid layout: 3 columns, 2 rows
 .link-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  gap: 1em;
+  margin-top: 2em;
+} */
+
+.link-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 1em;
   margin-top: 2em;
 }
@@ -34,20 +51,20 @@ title: TORRRTUGA
 /* Shared button styles */
 .link-button,
 .dropdown-button {
-  font-size: 1.4em;
-  color: white;
-  padding: 1em;
-  border-radius: 12px;
-  text-align: center;
+  font-size: 1.1em;
+  color: var(--text);
+  padding: 1.2em;
+  border-radius: 10px;
+  text-align: left;
   text-decoration: none;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
-  height: 100px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  min-height: 75px;
+  height: auto;
+  white-space: normal;
   cursor: pointer;
+  transition: all 0.25s ease;
 }
 
 /* Static links */
@@ -56,12 +73,18 @@ title: TORRRTUGA
 }
 
 /* Individual color overrides */
-.About        { background-color: #117a8b; }
-.experiment   { background-color: #1d91c0; }
-.news         { background-color: #145a7a; }
-.retrieval    { background-color: #2a5d9f; }
-.deployment   { background-color: #3167b2; }
-.publications { background-color: #635bb1; }
+.About        { background: var(--lavender); }
+.experiment   { background: var(--sage); }
+.news         { background: var(--rose); }
+.retrieval    { background: var(--periwinkle); }
+.deployment   { background: var(--lavender); }
+.publications { background: var(--sage); }
+
+.link-button:hover,
+.dropdown-button:hover {
+  filter: brightness(0.97);
+  transform: translateY(-3px);
+}
 
 /* Dropdown wrapper */
 .dropdown {
@@ -71,27 +94,20 @@ title: TORRRTUGA
 
 /* Dropdown content styling */
 .dropdown-content {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  right: 0;
-  background-color: white;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  z-index: 1;
+  background: #FBFAFC;
+  border: 1px solid #E5E0EF;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(55,54,68,0.08);
   padding: 0.5em 0;
 }
 
 .dropdown-content a {
-  display: block;
-  padding: 0.5em 1em;
-  text-decoration: none;
-  color: #155799;
+  color: var(--text);
+  padding: 0.7em 1em;
 }
 
 .dropdown-content a:hover {
-  background-color: #f0f0f0;
+  background: var(--lavender);
 }
 
 .dropdown:hover .dropdown-content {
