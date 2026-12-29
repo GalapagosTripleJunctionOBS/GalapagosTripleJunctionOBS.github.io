@@ -33,17 +33,10 @@ title: TORRRTUGA
 
 
 <style>
-/* Grid layout: 3 columns, 2 rows
+/* Grid layout: 3 columns, 2 rows */
 .link-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1em;
-  margin-top: 2em;
-} */
-
-.link-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
   gap: 1em;
   margin-top: 2em;
 }
@@ -73,18 +66,12 @@ title: TORRRTUGA
 }
 
 /* Individual color overrides */
-.About        { background: var(--lavender); }
-.experiment   { background: var(--sage); }
-.news         { background: var(--rose); }
-.retrieval    { background: var(--periwinkle); }
-.deployment   { background: var(--lavender); }
-.publications { background: var(--sage); }
-
-.link-button:hover,
-.dropdown-button:hover {
-  filter: brightness(0.97);
-  transform: translateY(-3px);
-}
+.About        { background-color: #117a8b; }
+.experiment   { background-color: #1d91c0; }
+.news         { background-color: #145a7a; }
+.retrieval    { background-color: #2a5d9f; }
+.deployment   { background-color: #3167b2; }
+.publications { background-color: #635bb1; }
 
 /* Dropdown wrapper */
 .dropdown {
@@ -94,20 +81,27 @@ title: TORRRTUGA
 
 /* Dropdown content styling */
 .dropdown-content {
-  background: #FBFAFC;
-  border: 1px solid #E5E0EF;
-  border-radius: 10px;
-  box-shadow: 0 5px 15px rgba(55,54,68,0.08);
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  z-index: 1;
   padding: 0.5em 0;
 }
 
 .dropdown-content a {
-  color: var(--text);
-  padding: 0.7em 1em;
+  display: block;
+  padding: 0.5em 1em;
+  text-decoration: none;
+  color: #155799;
 }
 
 .dropdown-content a:hover {
-  background: var(--lavender);
+  background-color: #f0f0f0;
 }
 
 .dropdown:hover .dropdown-content {
