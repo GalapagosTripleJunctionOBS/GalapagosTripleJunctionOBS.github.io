@@ -4,30 +4,61 @@ title: TORRRTUGA
 ---
 
 <style>
+  @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+  /* All headings */
+  h1, h2, h3, h4 {
+  font-family: 'Lora', serif;
+  color: #373644;
+  line-height: 1.3;
+  }
+
+  /* Main website title */
+  header h1 {
+  font-family: 'Lora', serif;
+  font-size: 42px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  }
+
+  /* Navigation buttons */
+  .link-button,
+  .dropdown-button {
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 600;
+  }
 
   :root {
   --background: #F6F4F7;
-  --lavender: #E5E0EF;
-  --periwinkle: #DCE2F1;
-  --sage: #DDE7DF;
+  --lavender: #ae9cb7;
+  --sage: #a5b79c;
   --rose: #EADCE3;
   --text: #373644;
   --accent: #77718F;
   }
+
   header {
-    background-color: #0077be !important;
-    background-image: linear-gradient(120deg, #003973, #0077be, #00c6ff) !important;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    height: 250px;
-    color: white;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 2em;
-    text-shadow: 1px 1px 5px #000;
+  background-image:
+    linear-gradient(
+      rgba(35, 34, 48, 0.30),
+      rgba(35, 34, 48, 0.45)
+    ),
+    url('/assets/rec_imgs/obs.jpg') !important;
+
+  background-size: cover;
+  background-position: center 55%;
+  background-repeat: no-repeat;
+
+  height: 300px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 2em;
+  text-shadow: 1px 2px 5px rgba(0,0,0,0.5);
   }
+  
 </style>
 
 
@@ -65,13 +96,20 @@ title: TORRRTUGA
   display: flex;
 }
 
-/* Individual color overrides */
+/* Individual color overrides
 .About        { background-color: #117a8b; }
 .experiment   { background-color: #1d91c0; }
 .news         { background-color: #145a7a; }
 .retrieval    { background-color: #2a5d9f; }
 .deployment   { background-color: #3167b2; }
-.publications { background-color: #635bb1; }
+.publications { background-color: #635bb1; } */
+
+.About        { background: var(--lavender); }
+.experiment   { background: var(--sage); }
+.news         { background: var(--lavender); }
+.retrieval    { background: var(--lavender); }
+.deployment   { background: var(--sage); }
+.publications { background: var(--sage); }
 
 /* Dropdown wrapper */
 .dropdown {
