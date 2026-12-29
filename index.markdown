@@ -19,6 +19,7 @@ title: TORRRTUGA
   font-size: 42px;
   font-weight: 600;
   letter-spacing: 0.5px;
+  color: white;
   }
 
   /* Navigation buttons */
@@ -30,8 +31,8 @@ title: TORRRTUGA
 
   :root {
   --background: #F6F4F7;
-  --lavender: #ae9cb7;
-  --sage: #a5b79c;
+  --lavender: #9ca5b7;
+  --sage: #cdd7c8;
   --rose: #EADCE3;
   --text: #373644;
   --accent: #77718F;
@@ -58,7 +59,7 @@ title: TORRRTUGA
   padding: 2em;
   text-shadow: 1px 2px 5px rgba(0,0,0,0.5);
   }
-  
+
 </style>
 
 
