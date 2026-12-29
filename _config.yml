@@ -21,7 +21,7 @@
 title: TORRRTUGA
 email: eilon@geol.ucsb.edu
 description: >- # this means to ignore newlines until "baseurl:"
- This is the website/blog for the TORRRTUGA Experiment (Triple-junction OBS Ridge-Ridge-Ridge Tomography of Upwelling Galapagos Asthenosphere), an ambitious ocean-bottom seismometer deployment to image and understand mid-ocean ridge dynamics.
+Imaging mantle dynamics beneath a ridge-ridge-ridge triple junction.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: eilonzach
@@ -35,7 +35,7 @@ plugins:
 
 include:
   - assets
-  
+
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to
