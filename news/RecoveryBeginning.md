@@ -4,14 +4,14 @@ title: Adiós, Costa Rica!
 permalink: /news/RecoveryBeginning/
 ---
 
-/*
+<!--
 <style>
   header {
     background-color: #0077be !important;
     background-image: linear-gradient(120deg, #003973, #0077be, #00c6ff) !important;
   }
 </style>
-*/
+-->
 
 # The Galapagos Triple Junction OBS Recovery is underway!
 

@@ -4,14 +4,14 @@ title: Life through memes
 permalink: /retrieval/Mimeme/
 ---
 
-/*
+<!--
 <style>
   header {
     background-color: #0077be !important;
     background-image: linear-gradient(120deg, #003973, #0077be, #00c6ff) !important;
   }
 </style>
-*/
+-->
 
 
 Science at sea is a serious matter. It demands critical thinking, precision, and as much attention as one can stand to dedicate to it (among many, many other things). Not only is it a mental game, but it similarly pushes you to your physical limit. How many cups of coffee are needed to keep the night shift awake at 3:00am? How many to get the morning shift up at 5:00? When that OBS breaches the surface after months of deep sea darkness, which team will pull it on board and let it bask in the Sun once again? All this to say: it is the people, in fact, that drive this operation forward. It was human curiosity that sired the concept of this cruise, and it will be human resolve that brings it home.
