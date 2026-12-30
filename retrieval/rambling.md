@@ -45,5 +45,28 @@ ps. "the exceedingly calm" waters have been replaced by swells of upto 4 mt (~13
   <img src="/assets/rec_imgs/ramble/sunset_25dec.jpg" alt="Christmas sunset! PC: Zach Eilon." style="max-width: 100%; height: auto; display: block; margin: 1.5em auto;" />
   <figcaption style="text-align: center;">Christmas sunset! PC: Zach Eilon.</figcaption>
 </figure>
+<hr>
+
+<div class="post-navigation">
+
+  {% if page.previous %}
+    <div class="post-nav-prev">
+      <small>← PREVIOUS POST</small><br>
+      <a href="{{ page.previous.url }}">
+        {{ page.previous.title }}
+      </a>
+    </div>
+  {% endif %}
+
+  {% if page.next %}
+    <div class="post-nav-next">
+      <small>NEXT POST →</small><br>
+      <a href="{{ page.next.url }}">
+        {{ page.next.title }}
+      </a>
+    </div>
+  {% endif %}
+
+</div>
 
 [← Back to Home](/)
