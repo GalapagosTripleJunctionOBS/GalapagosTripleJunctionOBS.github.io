@@ -1,0 +1,72 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Global fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+/* General typography */
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  color: #373644;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Lora', serif;
+  color: #373644;
+}
+
+/* Global header */
+header {
+  background-color: #373644 !important;
+
+  background-image:
+    linear-gradient(
+      rgba(35, 34, 48, 0.30),
+      rgba(35, 34, 48, 0.45)
+    ),
+    url('/assets/rec_imgs/obs.jpg') !important;
+
+  background-size: cover;
+  background-position: center 55%;
+  background-repeat: no-repeat;
+
+  height: 300px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2em;
+  text-shadow: 1px 1px 5px #000;
+}
+
+/* Main title */
+header .project-name {
+  font-family: 'Lora', serif;
+  font-size: 46px;
+  font-weight: 600;
+  color: white !important;
+}
+
+/* Subtitle */
+header .project-tagline {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  color: #E5E0EF !important;
+}
+
+/* Mobile header */
+@media (max-width: 600px) {
+  header {
+    height: 220px;
+    padding: 1.2em;
+  }
+
+  header .project-name {
+    font-size: 32px;
+  }
+}

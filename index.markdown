@@ -38,7 +38,7 @@ title: TORRRTUGA
   :root {
   --background: #F6F4F7;
   --lavender: #9ca5b7;
-  --sage: #d7c8cd;
+  --sage: #d0cfcf;
   --rose: #EADCE3;
   --text: #373644;
   --accent: #77718F;

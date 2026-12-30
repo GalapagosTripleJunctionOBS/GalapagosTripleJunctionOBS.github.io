@@ -4,6 +4,7 @@ title: Desultory Ramblings at Sea
 permalink: /retrieval/ramble/
 ---
 
+/*
 <style>
 header {
   background-color: #373644 !important;
@@ -14,6 +15,7 @@ header {
     ),
     url('/assets/rec_imgs/obs.jpg') !important;
 </style>
+*/
 
 Sitting on the aft deck, staring at the distant horizon, where the navy blue Pacific Ocean met the moody sky, I suddenly realised that this was the furthest I'd ever been from any civilisation. With a strong El Niño underway, we are cruising under a band of clouds, resulting in dramatic storm cells on display, all around us (see pic below). Some covering an entire quarter of the horizon, while others look like pencils of rain. Despite this, the water has been exceedingly calm with a gentle breeze with no 'white horses'. However, the sea surface temperatures have been anomolously high, even for El Niño years. An [Argo float](https://argo.ucsd.edu/about/) we deployed at 4.5° N, 95° W measured a ~2°C higher temperature (from a mean of 28°C) within a one-degree radius of the location.
 
@@ -37,7 +39,7 @@ Until then, ciao!
 Cheers,
 Shubh
 
-ps. the "the exceedingly calm" waters have been replaced by swells of upto 4 mt (~13 ft)!
+ps. "the exceedingly calm" waters have been replaced by swells of upto 4 mt (~13 ft)!
 
 <figure>
   <img src="/assets/rec_imgs/ramble/sunset_25dec.jpg" alt="Christmas sunset! PC: Zach Eilon." style="max-width: 100%; height: auto; display: block; margin: 1.5em auto;" />

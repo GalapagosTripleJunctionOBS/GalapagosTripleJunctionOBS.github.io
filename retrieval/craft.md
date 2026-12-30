@@ -4,13 +4,14 @@ title: Crafting the night away
 permalink: /retrieval/craft/
 ---
 
-
+/*
 <style>
   header {
     background-color: #0077be !important;
     background-image: linear-gradient(120deg, #003973, #0077be, #00c6ff) !important;
   }
 </style>
+*/
 
 The night shift has been keeping busy with arts and crafts! In between OBS recoveries, we decided to channel our younger selves by folding paper and picking up colored Sharpies. Thanks to Hannah (OBS tech on board) and her well-stocked supply of Sharpies and construction paper, our oh-so-white science lab is now festive for the season.
 
