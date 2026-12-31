@@ -29,7 +29,7 @@ Lovingly, Carla xoxo
 
 **Costa Rica to R/V Sally Ride!**
 <figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
-  <img src="/assets/rec_imgs/memes/jaccuzi.jpg" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/jaccuzi.jpg" style="width: 45%; height: auto;" />
   <img src="/assets/rec_imgs/memes/walk_boat.jpg" style="width: 40%; height: auto;" />
   <figcaption style="text-align: center;"></figcaption>
 </figure>
@@ -37,7 +37,7 @@ The hotel in Costa Rica had a jacuzzi despite the temperatures consistently bein
 
 **First night!**
 <figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
-  <img src="/assets/rec_imgs/memes/lamb.png" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/lamb.png" style="width: 45%; height: auto;" />
   <img src="/assets/rec_imgs/memes/fall.gif" style="width: 50%; height: auto;" />
   <figcaption></figcaption>
 </figure>
@@ -62,23 +62,23 @@ The gym aboard the ship does not have AC and instead rests at a comfortable temp
 
 **XBT & ARGO!**
 <figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
-  <img src="/assets/rec_imgs/memes/XBT2.jpg" style="width: 40%; height: auto;" />
-  <img src="/assets/rec_imgs/memes/float_deploy.jpg" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/XBT2.jpg" style="width: 45%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/float_deploy.jpg" style="width: 45%; height: auto;" />
   <figcaption></figcaption>
 </figure>
 One of our ResTechs, Drew, got us good with a prank. He described the XBT deployment as an explosive device, then proceeded to trick us into thinking we launched a dud that could explode at any second.
 
 **Equator**
 <figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
-  <img src="/assets/rec_imgs/memes/equator.jpg" style="width: 40%; height: auto;" />
-  <img src="/assets/rec_imgs/memes/eq_rainbow.jpg" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/equator.jpg" style="width: 45%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/eq_rainbow.jpg" style="width: 45%; height: auto;" />
   <figcaption></figcaption>
 </figure>
 
 **OBS recovery**
 <figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
   <img src="/assets/rec_imgs/memes/fast_OBS.jpg" style="width: 30%; height: auto;" />
-  <img src="/assets/rec_imgs/memes/OBS_mog.jpg" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/OBS_mog.jpg" style="width: 50%; height: auto;" />
   <figcaption></figcaption>
 </figure>
 Tagging is attaching ropes to the surfaced OBS (clipping carabiners on the frame) to lift it off the ocean surface.
