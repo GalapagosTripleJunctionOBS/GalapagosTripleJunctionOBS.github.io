@@ -104,13 +104,3 @@ header .project-tagline {
   text-align: right;
   margin-left: auto;
 }
-
-@media (max-width: 600px) {
-  .post-navigation {
-    flex-direction: column;
-  }
-
-  .post-nav-next {
-    text-align: left;
-  }
-}
