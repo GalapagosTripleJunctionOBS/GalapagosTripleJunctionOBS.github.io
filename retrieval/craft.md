@@ -12,6 +12,7 @@ permalink: /retrieval/craft/
   }
 </style>
 -->
+December 26, 2026
 
 The night shift has been keeping busy with arts and crafts! In between OBS recoveries, we decided to channel our younger selves by folding paper and picking up colored Sharpies. Thanks to Hannah (OBS tech on board) and her well-stocked supply of Sharpies and construction paper, our oh-so-white science lab is now festive for the season.
 

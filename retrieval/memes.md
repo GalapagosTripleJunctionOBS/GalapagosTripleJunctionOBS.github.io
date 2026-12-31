@@ -12,7 +12,7 @@ permalink: /retrieval/Mimeme/
   }
 </style>
 -->
-
+December 21, 2026
 
 Science at sea is a serious matter. It demands critical thinking, precision, and as much attention as one can stand to dedicate to it (among many, many other things). Not only is it a mental game, but it similarly pushes you to your physical limit. How many cups of coffee are needed to keep the night shift awake at 3:00am? How many to get the morning shift up at 5:00? When that OBS breaches the surface after months of deep sea darkness, which team will pull it on board and let it bask in the Sun once again? All this to say: it is the people, in fact, that drive this operation forward. It was human curiosity that sired the concept of this cruise, and it will be human resolve that brings it home.
 
@@ -57,5 +57,33 @@ The hotel in Costa Rica had a jacuzzi despite the temperatures consistently bein
   <figcaption></figcaption>
 </figure>
 The gym aboard the ship does not have AC and instead rests at a comfortable temperature of 29C (84F) with 75% humidity.
+
+*December 31, 2026: second round of mimemes.*
+
+**XBT & ARGO!**
+<figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
+  <img src="/assets/rec_imgs/memes/XBT2.jpg" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/float_deploy.jpg" style="width: 40%; height: auto;" />
+  <figcaption></figcaption>
+</figure>
+One of our ResTechs, Drew, got us good with a prank. He described the XBT deployment as an explosive device, then proceeded to trick us into thinking we launched a dud that could explode at any second.
+
+**Equator**
+<figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
+  <img src="/assets/rec_imgs/memes/equator.jpg" style="width: 40%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/eq_rainbow.jpg" style="width: 40%; height: auto;" />
+  <figcaption></figcaption>
+</figure>
+
+**OBS recovery**
+<figure style="display: flex; justify-content: center; align-items: center; gap: 1em; margin: 1.5em auto;">
+  <img src="/assets/rec_imgs/memes/fast_OBS.jpg" style="width: 30%; height: auto;" />
+  <img src="/assets/rec_imgs/memes/OBS_mog.jpg" style="width: 40%; height: auto;" />
+  <figcaption></figcaption>
+</figure>
+Tagging is attaching ropes to the surfaced OBS (clipping carabiners on the frame) to lift it off the ocean surface.
+
+
+
 
 [← Back to Home](/)
