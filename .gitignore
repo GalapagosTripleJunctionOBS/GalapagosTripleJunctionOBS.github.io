@@ -4,5 +4,5 @@ _site
 .jekyll-metadata
 vendor
 Gemfile.lock
-*DS_store
+*DS_Store
 *.HEIC

@@ -70,3 +70,47 @@ header .project-tagline {
     font-size: 32px;
   }
 }
+/* Previous / Next post navigation */
+
+.post-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 3em;
+  padding-top: 1.5em;
+  border-top: 1px solid #E5E0EF;
+}
+
+.post-navigation a {
+  color: #77718F;
+  text-decoration: none;
+  font-family: 'Lora', serif;
+  font-size: 17px;
+}
+
+.post-navigation a:hover {
+  color: #504967;
+  text-decoration: underline;
+}
+
+.post-navigation small {
+  color: #92909E;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.post-nav-next {
+  text-align: right;
+  margin-left: auto;
+}
+
+@media (max-width: 600px) {
+  .post-navigation {
+    flex-direction: column;
+  }
+
+  .post-nav-next {
+    text-align: left;
+  }
+}
